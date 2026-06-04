@@ -1,0 +1,189 @@
+Departamento Item Estimativa Preço Unitário Quantidade Preço Total
+Hortifrutti Abóbora
+Hortifrutti Abobrinha
+Cozinha Açúcar
+Cozinha Açúcar refinado
+Cozinha Água com gás
+Limpeza Água sanitária
+Limpeza Álcool
+Temperos Alecrim
+Hortifrutti Alface
+Hortifrutti Alho
+Limpeza Amaciante (geral)
+Limpeza Amaciante Ruth (Gabriel)
+Cozinha Arroz
+Cozinha Aveia
+Cozinha Azeite
+Hortifrutti Banana
+Cozinha Banha (450g - Frimesa)
+Cozinha Banha (450g - Frimesa)
+Hortifrutti Batata doce
+Proteína/congelados Batata frita
+Hortifrutti Batata inglesa
+Cozinha Batata palha
+Hortifrutti Berinjela
+Cozinha Bebida alcoólica
+Hortifrutti Beterraba
+Temperos Bicarbonato de sódio
+Cozinha Biscoito (Dani)
+Cozinha Biscoito (Gabriel)
+Cozinha Biscoito 1 (Sophie) - Club Social
+Cozinha Biscoito 2 (Sophie)
+Cozinha Biscoito polvilho
+Cozinha Biscoito arroz (crianças)
+Cozinha Bolo Ana Maria (com 2)
+Cozinha Bolo Ana Maria (com 2)
+Limpeza Bombril
+Hortifrutti Brócolis
+Temperos Cacau (32%)
+Cozinha Café solúvel
+Temperos Caldo camarão
+Temperos Canela em pó
+Cozinha Cápsula
+Proteína/congelados Carne bovina 1
+Proteína/congelados Carne bovina 2 / Carne Moída
+Proteína/congelados Carne moída
+Proteína/congelados Carne suína
+Limpeza Casa e perfume
+Cozinha Catchup
+Hortifrutti Cebola
+Hortifrutti CenouraCozinha Chá (Bruno)
+Cozinha Chá (Dani)
+Cozinha Chantily
+Hortifrutti Cheiro verde
+Hortifrutti Chuchu
+Limpeza Cif
+Higiene Pessoal Condicionador (Dani)
+Higiene Pessoal Condicionador (Gabriel)
+Hortifrutti Couve
+Hortifrutti Couve-flor
+Cozinha Cream Cheese (300g)
+Temperos Creme cebola
+Cozinha Creme de leite
+Higiene Pessoal Creme massagem (Dani)
+Cozinha Danoninho
+Limpeza Desengordurante
+Limpeza Desinfetante
+Higiene Pessoal Desodorante (Bruno)
+Higiene Pessoal Desodorante (Dani)
+Limpeza Detergente
+Cozinha Ervilha
+Hortifrutti Ervilha
+Limpeza Esponja
+Limpeza Esponja (uso geral)
+Cozinha Extrato de tomate
+Cozinha Farinha arroz
+Cozinha Farinha mandioca (para farofa)
+Temperos Farinha panko
+Cozinha Feijão mulatinho
+Cozinha Feijão preto
+Cozinha Feijão vermelho
+Proteína/congelados Frango (filé peito)
+Proteína/congelados Frango (filé sobrecoxa)
+Proteína/congelados Frango (filezinho) / F passarinho
+Proteína/congelados Frango (sobrecoxa)
+Cozinha Fubá
+Temperos Fumaça
+Cozinha Gelatina
+Cozinha Geleia
+Cozinha Guara plus (200 ml)
+Cozinha Guaraná (concentrado)
+Cozinha Guaraná (xarope)
+Cozinha Guardanapo
+Proteína/congelados Hambúrguer
+Proteína/congelados Hambúrguer - Sophie
+Limpeza Harpic
+Hortifrutti Inhame
+Cozinha Insulfilm
+Cozinha Iogurte (Sophie)
+Cozinha Iogurte (Sophie)Cozinha Iogurte natural
+Cozinha Isotônico (Sophie)
+Hortifrutti Laranja
+Limpeza Lava-roupa (uso geral)
+Limpeza Lava-roupa coco (Gabriel)
+Cozinha Leite
+Cozinha Leite condensado
+Cozinha Leite de coco
+Cozinha Leite em pó
+Cozinha Leite Leitíssimo
+Higiene Pessoal Lenço umedecido
+Hortifrutti Limão
+Temperos Limão e ervas
+Proteína/congelados Linguiça
+Proteína/congelados Linguiça calabresa
+Hortifrutti Maçã
+Cozinha Macarrão (espaguete)
+Cozinha Macarrão (ninho)
+Cozinha Macarrão (Parafuso)
+Cozinha Macarrão (Penne)
+Cozinha Maionese
+Cozinha Maizena
+Hortifrutti Mamão / Cereja
+Hortifrutti Manga
+Cozinha Manteiga
+Higiene Pessoal Máscara capilar (Dani)
+Cozinha Massa de bolo
+Cozinha Mate
+Cozinha Mate com gás
+Cozinha Mel
+Cozinha Milho
+Cozinha Milho
+Cozinha Milho (pipoca)
+Cozinha Molho Big Bobs
+Cozinha Molho Shoyu
+Hortifrutti Morango
+Cozinha Óleo
+Limpeza Óleo Peroba (branco)
+Temperos Olivier
+Temperos Orégano
+Cozinha Ovo de codorna
+Cozinha Palmito
+Cozinha Pão (Bruno)
+Cozinha Pão (Dani)
+Cozinha Pão (Gabriel)
+Cozinha Pão (Sophie)
+Cozinha Pão Hambúrguer
+Cozinha Pão Wickbold
+Pão de alho
+Limpeza Papel higiênicoCozinha Papel toalha
+Temperos Páprica defumada
+Limpeza Pasta Ruth
+Hortifrutti Pêra / Pêssego
+Hortifrutti Pimentão
+Cozinha Pipoca
+Cozinha Queijo mussarela ralado
+Cozinha Queijo parmesão ralado
+Cozinha Queijo prato fatiado
+Hortifrutti Quiabo
+Cozinha Rap10
+Hortifrutti Repolho
+Cozinha Requeijão - 400g
+Cozinha Requeijão - 400g
+Limpeza Rodo pia
+Hortifrutti Rúcula
+Limpeza Sabão líquido (uso geral)
+Limpeza Sabão barra - coco
+Higiene Pessoal Sabonete - barra
+Cozinha Saco lixo (pia)
+Cozinha Saco plástico
+Limpeza Sapólio
+Higiene Pessoal Shampoo (Dani)
+Cozinha Suco (outro)
+Cozinha Suco de caju
+Cozinha Suco de maracujá
+Cozinha Suco de uva
+Cozinha Suco Sophie (Del Vale)
+Cozinha Suco Sophie (Dafruta)
+Temperos Tempero do chef
+Higiene Pessoal Tinta cabelo (Dani)
+Limpeza Tira-limo
+Hortifrutti Tomate
+Limpeza Uau (preto/roxo)
+Hortifrutti Uva
+Hortifrutti Vagem
+Limpeza Veja azul
+Cozinha Vinagre
+Cozinha Whey (Gabriel)
+Cozinha Yo Pro (similar + barato)
+Yo Pro 1l
+Yo Pro 1l (similar)
